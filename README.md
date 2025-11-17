@@ -6,6 +6,9 @@ Este é o projeto `jaffle-shop` configurado para usar dbt Core e BigQuery. Além
 
 ### 1. Instalar Dependências
 
+
+Detalhe, é provavel que seja necessario a instalacao de 'poetry self add poetry-dotenv-plugin'
+
 Instale as dependências necessárias usando `poetry`:
 
 ```bash
